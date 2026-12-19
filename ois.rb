@@ -8,3 +8,7 @@ print "oi e nao pula linha"
 
 mensagem = "numero de caracteres da string"
 puts mensagem.length # length é o tamanho da string
+
+#converter tipos
+numero = "123".to_i
+puts "converteu 123 de texto pra inteiro: #{numero}"
